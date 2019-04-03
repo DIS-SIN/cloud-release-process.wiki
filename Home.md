@@ -12,7 +12,7 @@ Welcome to the cloud-release-process wiki!
 
 More details welcome.
 
-## What do we want our end start to look like?  
+## What do we want our end state to look like?  
 
 ### Priority
 * Choose a deployment target - CDS, Stats Can, ESDC etc. have chosen managed Kubernetes services on either Azure.
