@@ -4,6 +4,13 @@ Welcome to the cloud-release-process wiki!
 
 ## What does it take to build & deploy today?
 
+* Create Azure container service
+* Configure Azure container service (ssl etc.)
+* Manually build docker container
+* Manually push to Docker Hub
+* Pull from Azure container service
+
+More details welcome.
 
 ## What do we want our end start to look like?  
 
