@@ -8,6 +8,7 @@ Welcome to the cloud-release-process wiki!
 ## What do we want our end start to look like?  
 
 ### Priority
+* Choose a deployment target - CDS, Stats Can, ESDC etc. have chosen managed Kubernetes services on either Azure.
 * 1-click deploy
 * 1-click rollback
 * Everything versioned
