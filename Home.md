@@ -1,11 +1,24 @@
 Welcome to the cloud-release-process wiki!
 
-TODO
+# TODO
 
-What does it take to build & deploy today?
+## What does it take to build & deploy today?
 
-What do we want our end start to look like?  
 
-Wishlist
+## What do we want our end start to look like?  
+
+### Priority
+* 1-click deploy
+* 1-click rollback
+* Everything versioned
+* No manual steps
+* Developers have access to deploy whatever they want when they want
+
+# Wishlist
+
+* Security scanning
+* Centralized logging
+* Centralized monitoring
+* Centralized authentication
 
 
