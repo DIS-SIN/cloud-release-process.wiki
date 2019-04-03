@@ -22,3 +22,11 @@ Welcome to the cloud-release-process wiki!
 * Centralized authentication
 
 
+*** 
+Potential Tools
+
+
+* Weave Cloud (Supported Product) -- CD/Monitoring/Logging
+* Weave Flux (OSS) - CD 
+* Azure DevOps CI/CD
+* AWS CodeDeploy CI/CD
