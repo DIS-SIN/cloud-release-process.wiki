@@ -34,7 +34,10 @@ More details welcome.
 Potential Tools
 
 
-* Weave Cloud (Supported Product) -- CD/Monitoring/Logging
+* Weave Cloud (Supported Product) - CD/Monitoring/Logging
 * Weave Flux (OSS) - CD 
-* Azure DevOps CI/CD
-* AWS CodeDeploy CI/CD
+* Azure DevOps - CI/CD
+* AWS CodeDeploy - CI/CD
+* GitLab Auto DevOps - CI/CD
+* CircleCI - CI
+
