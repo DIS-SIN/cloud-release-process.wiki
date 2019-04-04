@@ -7,8 +7,17 @@ Welcome to the cloud-release-process wiki!
 * Create Azure container service
 * Configure Azure container service (ssl etc.)
 * Manually build docker container
-* Manually push to Docker Hub
-* Pull from Azure container service
+* Manually Pull from Azure container service
+* Manually set up VM
+* Manually configure web server (NGINX ect)
+* Manually clone code from github
+* Manually daemonize processes 
+* Manually set up databases
+* Manually set up SSH access to server (lose keys a lot of the time)
+* Manually testing apps to ensure they work 
+* Manually updating apps and Deamons by pulling latest code from github on the server 
+* Must be super admin to be able to easily deploy resources
+
 
 More details welcome.
 
@@ -21,6 +30,7 @@ More details welcome.
 * Everything versioned
 * No manual steps
 * Developers have access to deploy whatever they want when they want
+* Real costing reports per project to ensure resource efficiency 
 
 # Wishlist
 
@@ -28,6 +38,7 @@ More details welcome.
 * Centralized logging
 * Centralized monitoring
 * Centralized authentication
+
 
 
 *** 
