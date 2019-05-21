@@ -1,7 +1,7 @@
 # Kubernetes Resources
 
 1. [Training Resources](#Training)
-2. [Details of existing set up](#Deployment)
+2. [Details of existing set up](https://github.com/DIS-SIN/cloud-release-process/wiki/Deploying-EKS)
 
 
 ## Training <a name="Training"></a>
