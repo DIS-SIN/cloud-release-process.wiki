@@ -14,4 +14,4 @@ A sample `config.yaml` is in this repo.
 
 Update your kubeconfig
 
-`eksctl utils write-kubeconfig --namne dis-sin-kube --region us-east-1`
+`eksctl utils write-kubeconfig --namne dis-sin-kube --region us-east-2`
