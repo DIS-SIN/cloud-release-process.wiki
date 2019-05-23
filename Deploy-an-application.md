@@ -45,19 +45,44 @@ A few commands to check its status:
 kubectl describe deployment openregistry-deployment
 kubectl get pods
 kubectl logs <podname> 
+If your container previously crashed:
+kubectl logs --previous yourpodname yourcontainername`
 ```
+
+If your container is running but appears to be misbehaving:
+
+`kubectl exec -it pod /bin/sh`
+
+Now you have console access to the pod and can troubleshoot it, assuming your pod has `/bin/sh`...
 
 Assuming everything has deployed OK, you can now expose the service to the internet:
 
-`kubectl expose deployment openregistry --type=LoadBalancer --name=openregistry --port=80 --target-port=5054 --dry-run -o > openregistry-service.yaml`
+`kubectl expose deployment openregistry --type=LoadBalancer --name=openregistry --port=80 --target-port=3000 --dry-run -o > openregistry-service.yaml`
 
-This command will generate a Service manifest that provisions an AWS Application Load Balancer listening on port 80. It'll direct requests to the backend pods on port 5054.
+This command will generate a Service manifest that provisions an AWS Application Load Balancer listening on port 80. It'll direct requests to the backend pods on port 3000. This is the port that `yarn` is listening to inside the container.
 
 Apply it:
 
 `kubectl apply -f openregistry-service.yaml`
 
 
-The same commands from above can be used to troubleshoot the service.
+The same commands from above can be used to troubleshoot the service, in addition:
+
+`kubectl describe service openregistry-service`
+
+`kubectl get endpoints`
+
+There should be one endpoint related to your application. The endpoint should have a 192.168.x.x address on port 3000.
+
+If all looks good, try accessing your service...
+
+Find the DNS name associated with your internet-facing service:
+
+`kubectl get service`
+
+You should see a service called `openregisty-service` and an `EXTERNAL-IP`. Now try accessing it in your browser. Problems?  Check the troubleshooting steps. ;)
+
+
+
 
 
