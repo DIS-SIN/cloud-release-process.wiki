@@ -1,3 +1,12 @@
+## Prerequisites
+
+Install an EKS Cluster per [Deploying EKS](Deploying-EKS)
+
+[Install kubectl](https://kubernetes.io/docs/tasks/tools/install-kubectl/)
+
+[Install docker](https://docs.docker.com/docker-for-mac/install/)
+
+
 In this example, we'll deploy the `open-registry` application that Sinan built.
 
 
