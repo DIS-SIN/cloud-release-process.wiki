@@ -6,6 +6,7 @@ Install an EKS Cluster per [Deploying EKS](Deploying-EKS)
 
 [Install docker](https://docs.docker.com/docker-for-mac/install/)
 
+[Personal Docker Hub account](https://docs.docker.com/docker-id/)
 
 In this example, we'll deploy the `open-registry` application that Sinan built.
 
