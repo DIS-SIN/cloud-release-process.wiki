@@ -25,3 +25,8 @@ Accessing our current cluster
 `eksctl utils write-kubeconfig --name dis-sin-staging --region us-east-2`
 
 Run `kubeconfig get pods` to confirm you can access it.
+
+# Note 
+
+When using `external-dns`, you must add the IAM policy `external-dns` to the new EKS clusters' nodegroup role
+
