@@ -14,6 +14,7 @@ OR
 
 `eksctl create cluster -f config.yaml`
 
+
 A sample `config.yaml` is in this repo.
 
 Update your kubeconfig
@@ -26,7 +27,9 @@ Accessing our current cluster
 
 Run `kubeconfig get pods` to confirm you can access it.
 
+
 # Note 
 
 When using `external-dns`, you must add the IAM policy `external-dns` to the new EKS clusters' nodegroup role
 
+Document steps in creating `ingressController-iam-policy` & adding nodegroups to it.
