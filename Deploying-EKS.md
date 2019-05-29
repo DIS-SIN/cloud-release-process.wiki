@@ -1,3 +1,7 @@
+
+Prerequisites: An AWS account.
+
+
 Install the `eksctl` tool
 
 https://eksctl.io/
